@@ -11,10 +11,23 @@ pip install -r requirements.txt
 
 
 ```text
-VK_GROUP_TOKEN=ваш_токен_сообщества
-VK_GROUP_ID=123456789
-ORDER_CHAT_ID=3
-OPERATOR_CHAT_ID=4
+VK_GROUP_TOKEN=
+VK_GROUP_ID=
+
+
+
+ORDER_CHAT_ID=
+
+
+OPERATOR_CHAT_ID=
+
+
+PHOTO_SCREWS=
+PHOTO_FOAM=
+PHOTO_GLOVES=
+PHOTO_DOWELS=
+PHOTO_TAPE=
+
 ```
 
 `ORDER_CHAT_ID` — беседа, куда будут приходить оформленные заказы.
